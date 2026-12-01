@@ -1,17 +1,17 @@
 {
- "geradoEm": "2026-11-30T23:00:08.178Z",
+ "geradoEm": "2026-12-01T11:36:50.017Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
-   "total": 346,
+   "total": 369,
    "concluidas": 91,
-   "andamento": 33,
-   "atrasadas": 7,
-   "diasAtraso": 182,
+   "andamento": 30,
+   "atrasadas": 11,
+   "diasAtraso": 193,
    "noPrazo": 48,
-   "avaliadas": 87,
-   "pctNoPrazo": 55,
+   "avaliadas": 91,
+   "pctNoPrazo": 53,
    "tempoMedio": -1.4,
    "semanas": [
     {
@@ -51,7 +51,7 @@
     },
     {
      "inicio": "30/11",
-     "pctNoPrazo": 55,
+     "pctNoPrazo": 53,
      "concluidas": 0
     }
    ],
@@ -65,11 +65,11 @@
   "areas": [
    {
     "nome": "Atividades Físicas",
-    "total": 168,
+    "total": 180,
     "concluidas": 32,
     "andamento": 22,
     "atrasadas": 5,
-    "diasAtraso": 105,
+    "diasAtraso": 110,
     "noPrazo": 18,
     "avaliadas": 31,
     "pctNoPrazo": 58,
@@ -125,11 +125,11 @@
    },
    {
     "nome": "Departamento Pessoal",
-    "total": 61,
+    "total": 65,
     "concluidas": 6,
     "andamento": 2,
     "atrasadas": 1,
-    "diasAtraso": 34,
+    "diasAtraso": 35,
     "noPrazo": 1,
     "avaliadas": 6,
     "pctNoPrazo": 17,
@@ -189,7 +189,7 @@
     "concluidas": 1,
     "andamento": 0,
     "atrasadas": 1,
-    "diasAtraso": 18,
+    "diasAtraso": 19,
     "noPrazo": 0,
     "avaliadas": 1,
     "pctNoPrazo": 0,
@@ -245,9 +245,9 @@
    },
    {
     "nome": "Novas Receitas",
-    "total": 39,
+    "total": 41,
     "concluidas": 39,
-    "andamento": 0,
+    "andamento": 1,
     "atrasadas": 0,
     "diasAtraso": 25,
     "noPrazo": 16,
@@ -305,14 +305,14 @@
    },
    {
     "nome": "Recursos Humanos",
-    "total": 66,
+    "total": 71,
     "concluidas": 13,
-    "andamento": 9,
-    "atrasadas": 0,
-    "diasAtraso": 0,
+    "andamento": 5,
+    "atrasadas": 4,
+    "diasAtraso": 4,
     "noPrazo": 13,
-    "avaliadas": 13,
-    "pctNoPrazo": 100,
+    "avaliadas": 17,
+    "pctNoPrazo": 76,
     "tempoMedio": -7,
     "semanas": [
      {
@@ -352,7 +352,7 @@
      },
      {
       "inicio": "30/11",
-      "pctNoPrazo": 100,
+      "pctNoPrazo": 76,
       "concluidas": 0
      }
     ],
