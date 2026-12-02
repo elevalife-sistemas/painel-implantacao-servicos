@@ -1,16 +1,16 @@
 {
- "geradoEm": "2026-12-01T11:36:50.017Z",
+ "geradoEm": "2026-12-02T09:25:47.508Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
-   "concluidas": 91,
+   "concluidas": 92,
    "andamento": 30,
    "atrasadas": 11,
-   "diasAtraso": 193,
-   "noPrazo": 48,
-   "avaliadas": 91,
+   "diasAtraso": 204,
+   "noPrazo": 49,
+   "avaliadas": 92,
    "pctNoPrazo": 53,
    "tempoMedio": -1.4,
    "semanas": [
@@ -52,13 +52,13 @@
     {
      "inicio": "30/11",
      "pctNoPrazo": 53,
-     "concluidas": 0
+     "concluidas": 1
     }
    ],
    "alertas": {
-    "enviados30d": 37,
-    "pctRespondidos30d": 8,
-    "semResposta30d": 34,
+    "enviados30d": 44,
+    "pctRespondidos30d": 7,
+    "semResposta30d": 41,
     "tempoMedioMin": 119
    }
   },
@@ -69,7 +69,7 @@
     "concluidas": 32,
     "andamento": 22,
     "atrasadas": 5,
-    "diasAtraso": 110,
+    "diasAtraso": 115,
     "noPrazo": 18,
     "avaliadas": 31,
     "pctNoPrazo": 58,
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 24,
+     "enviados30d": 29,
      "pctRespondidos30d": 0,
-     "semResposta30d": 24,
+     "semResposta30d": 29,
      "tempoMedioMin": null
     }
    },
@@ -129,7 +129,7 @@
     "concluidas": 6,
     "andamento": 2,
     "atrasadas": 1,
-    "diasAtraso": 35,
+    "diasAtraso": 36,
     "noPrazo": 1,
     "avaliadas": 6,
     "pctNoPrazo": 17,
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 2,
-     "pctRespondidos30d": 50,
-     "semResposta30d": 1,
+     "enviados30d": 3,
+     "pctRespondidos30d": 33,
+     "semResposta30d": 2,
      "tempoMedioMin": 4
     }
    },
@@ -189,7 +189,7 @@
     "concluidas": 1,
     "andamento": 0,
     "atrasadas": 1,
-    "diasAtraso": 19,
+    "diasAtraso": 20,
     "noPrazo": 0,
     "avaliadas": 1,
     "pctNoPrazo": 0,
@@ -237,22 +237,22 @@
      }
     ],
     "alertas": {
-     "enviados30d": 8,
+     "enviados30d": 9,
      "pctRespondidos30d": 0,
-     "semResposta30d": 8,
+     "semResposta30d": 9,
      "tempoMedioMin": null
     }
    },
    {
     "nome": "Novas Receitas",
     "total": 41,
-    "concluidas": 39,
+    "concluidas": 40,
     "andamento": 1,
     "atrasadas": 0,
     "diasAtraso": 25,
-    "noPrazo": 16,
-    "avaliadas": 36,
-    "pctNoPrazo": 44,
+    "noPrazo": 17,
+    "avaliadas": 37,
+    "pctNoPrazo": 46,
     "tempoMedio": 0.6,
     "semanas": [
      {
@@ -292,8 +292,8 @@
      },
      {
       "inicio": "30/11",
-      "pctNoPrazo": 44,
-      "concluidas": 0
+      "pctNoPrazo": 46,
+      "concluidas": 1
      }
     ],
     "alertas": {
@@ -309,7 +309,7 @@
     "concluidas": 13,
     "andamento": 5,
     "atrasadas": 4,
-    "diasAtraso": 4,
+    "diasAtraso": 8,
     "noPrazo": 13,
     "avaliadas": 17,
     "pctNoPrazo": 76,
