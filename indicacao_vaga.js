@@ -74,15 +74,17 @@
     ["ind_nome", "ind_tel", "ind_mail"].forEach(function (id) {
       q(id).addEventListener("input", function () {
         estado.nome = q("ind_nome").value.trim(); estado.tel = q("ind_tel").value.trim(); estado.email = q("ind_mail").value.trim();
-        estado.achado = null; q("ind_res").innerHTML = "";
+        estado.achado = null; estado.tk = (estado.tk || 0) + 1; q("ind_res").innerHTML = "";
       });
     });
     q("ind_ver").addEventListener("click", async function () {
       estado.nome = q("ind_nome").value.trim(); estado.tel = q("ind_tel").value.trim(); estado.email = q("ind_mail").value.trim();
       if (!estado.nome || (!estado.tel && !estado.email)) { toast("Informe o nome e ao menos telefone ou e-mail do indicado.", true); return; }
       var res = q("ind_res"); res.textContent = "Verificando...";
+      var meu = (estado.tk = (estado.tk || 0) + 1);
       try {
         var c = await procurar(estado.nome, estado.tel, estado.email);
+        if (meu !== estado.tk) return; // resultado antigo: ignora
         estado.achado = c;
         if (c) {
           res.innerHTML = '<div style="padding:8px;background:#eef7ee;border:1px solid #bcd9bc;border-radius:8px"><b>Já está no Banco de Talentos:</b> ' + esc(c.nome) +
