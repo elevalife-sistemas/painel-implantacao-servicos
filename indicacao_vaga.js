@@ -64,7 +64,11 @@
       '<div><label>Telefone (WhatsApp) *</label><input id="ind_tel" placeholder="(11) 99999-9999"></div>' +
       '<div><label>E-mail *</label><input id="ind_mail" type="email"></div></div>' +
       '<div style="margin-top:8px"><button type="button" class="rs-btn" id="ind_ver">Verificar no Banco de Talentos</button></div>' +
-      '<div id="ind_res" style="margin-top:8px;font-size:13px"></div></div>';
+      '<div id="ind_res" style="margin-top:8px;font-size:13px"></div>' +
+      '<div style="margin-top:10px;padding-top:8px;border-top:1px dashed #d8c3c7;display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end">' +
+      '<div><label>Entrevista - data e hora</label><input type="datetime-local" id="ind_ent"></div>' +
+      '<div><label>Duração</label><select id="ind_dur"><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option></select></div>' +
+      '<button type="button" class="rs-btn" id="ind_teams">Criar evento no Teams</button></div></div>';
     acts.parentNode.insertBefore(b, acts);
     var q = function (i) { return b.querySelector("#" + i); };
     q("ind_sel").addEventListener("change", function () {
@@ -90,14 +94,12 @@
           res.innerHTML = '<div style="padding:8px;background:#eef7ee;border:1px solid #bcd9bc;border-radius:8px"><b>Já está no Banco de Talentos:</b> ' + esc(c.nome) +
             (c.cargo ? ' - ' + esc(c.cargo) : '') + (c.cidade ? ' (' + esc(c.cidade) + ')' : '') + '<div style="margin-top:6px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
             (c.tem_curriculo ? '<button type="button" class="rs-btn" id="ind_cv">Abrir currículo</button>' : '<span style="color:#777">Sem currículo anexado.</span>') +
-            '<label>Agendar entrevista: <input type="datetime-local" id="ind_ent"></label></div>' +
-            '<div style="font-size:12px;color:#666;margin-top:4px">Ao salvar a vaga, o candidato é vinculado a ela e a data fica registrada nos requisitos diferenciais.</div></div>';
+            '</div><div style="font-size:12px;color:#666;margin-top:4px">Ao salvar a vaga, o candidato é vinculado a ela e a data da entrevista fica registrada nos requisitos diferenciais.</div></div>';
           var cv = res.querySelector("#ind_cv");
           if (cv) cv.addEventListener("click", async function () {
             try { var j = await get({ r: "curriculo-url", id: c.id }); if (j.url) window.open(j.url, "_blank"); else toast("Currículo indisponível.", true); }
             catch (e) { toast("Erro: " + e.message, true); }
           });
-          res.querySelector("#ind_ent").addEventListener("change", function (ev) { estado.entrevista = ev.target.value; });
         } else {
           var fone = dig(estado.tel);
           if (fone && fone.length <= 11) fone = "55" + fone;
@@ -112,6 +114,26 @@
           if (!link) res.querySelector("#ind_wa").addEventListener("click", function (e) { e.preventDefault(); toast("Informe o telefone para enviar pelo WhatsApp.", true); });
         }
       } catch (e) { res.textContent = "Erro ao verificar: " + e.message; }
+    });
+
+    q("ind_ent").addEventListener("change", function () { estado.entrevista = q("ind_ent").value; });
+    q("ind_teams").addEventListener("click", function () {
+      var nome = q("ind_nome").value.trim(), mail = q("ind_mail").value.trim(), ini = q("ind_ent").value;
+      if (!nome || !mail) { toast("Informe nome e e-mail do indicado antes de criar o evento.", true); return; }
+      if (!ini) { toast("Escolha a data e a hora da entrevista.", true); return; }
+      estado.entrevista = ini;
+      var d0 = new Date(ini); if (isNaN(d0)) { toast("Data inválida.", true); return; }
+      var fim = new Date(d0.getTime() + Number(q("ind_dur").value) * 60000);
+      var cargo = (document.getElementById("f_cargo") || {}).value || "vaga";
+      var gest = (document.getElementById("f_gemail") || {}).value || "";
+      var convid = [mail].concat(gest ? [gest.trim()] : []).join(",");
+      var tel = q("ind_tel").value.trim();
+      var corpo = "Entrevista - " + cargo + "\nCandidato indicado: " + nome + (tel ? "\nTelefone: " + tel : "") + "\nOrigem: indicação do coordenador.";
+      var url = "https://teams.microsoft.com/l/meeting/new?subject=" + encodeURIComponent("Entrevista - " + cargo + " - " + nome) +
+        "&startTime=" + encodeURIComponent(d0.toISOString()) + "&endTime=" + encodeURIComponent(fim.toISOString()) +
+        "&attendees=" + encodeURIComponent(convid) + "&content=" + encodeURIComponent(corpo);
+      window.open(url, "_blank");
+      toast("Abrindo o Teams com o evento preenchido. Confirme o envio do convite lá.");
     });
 
     // Validacao e registro na vaga (captura antes do salvar original)
