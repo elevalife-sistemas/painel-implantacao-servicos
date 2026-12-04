@@ -118,18 +118,20 @@
     });
   }
 
+  var pollId = null;
   function recarregar() {
     itens = coletar(); desenhar();
-    var temCob = itens.some(function (i) { return i.assunto !== "Implantação"; });
-    if (!temCob && typeof window.renderCoberturas === "function") {
-      try { window.renderCoberturas(); } catch (e) {}
-      [1500, 4000].forEach(function (ms) {
-        setTimeout(function () {
-          var p = document.getElementById("panel-kanbanunico");
-          if (p && p.classList.contains("active")) { itens = coletar(); desenhar(); }
-        }, ms);
-      });
-    }
+    if (pollId) clearInterval(pollId);
+    var n = 0;
+    pollId = setInterval(function () {
+      n++;
+      var p = document.getElementById("panel-kanbanunico");
+      if (!p || !p.classList.contains("active") || n > 25) { clearInterval(pollId); pollId = null; return; }
+      var tem = document.querySelectorAll("#coberturasBoard .card").length;
+      var mostrado = itens.filter(function (i) { return i.assunto !== "Implanta\u00e7\u00e3o"; }).length;
+      if (tem && tem !== mostrado) { itens = coletar(); desenhar(); }
+      else if (!tem && typeof window.renderCoberturas === "function" && n % 3 === 0) { try { window.renderCoberturas(); } catch (e) {} }
+    }, 2000);
   }
 
   function abrir() {
