@@ -1,18 +1,18 @@
 {
- "geradoEm": "2026-12-04T07:51:20.435Z",
+ "geradoEm": "2026-12-04T18:34:03.555Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
-   "concluidas": 99,
+   "concluidas": 100,
    "andamento": 27,
-   "atrasadas": 15,
+   "atrasadas": 14,
    "diasAtraso": 251,
    "noPrazo": 49,
    "avaliadas": 103,
    "pctNoPrazo": 48,
-   "tempoMedio": -1.1,
+   "tempoMedio": -1,
    "semanas": [
     {
      "inicio": "12/10",
@@ -52,14 +52,14 @@
     {
      "inicio": "30/11",
      "pctNoPrazo": 48,
-     "concluidas": 8
+     "concluidas": 9
     }
    ],
    "alertas": {
-    "enviados30d": 82,
+    "enviados30d": 98,
     "pctRespondidos30d": 12,
-    "semResposta30d": 72,
-    "tempoMedioMin": 71
+    "semResposta30d": 86,
+    "tempoMedioMin": 59
    }
   },
   "areas": [
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 52,
+     "enviados30d": 56,
      "pctRespondidos30d": 13,
-     "semResposta30d": 45,
+     "semResposta30d": 49,
      "tempoMedioMin": 50
     }
    },
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 8,
-     "pctRespondidos30d": 13,
-     "semResposta30d": 7,
+     "enviados30d": 12,
+     "pctRespondidos30d": 8,
+     "semResposta30d": 11,
      "tempoMedioMin": 4
     }
    },
@@ -237,23 +237,23 @@
      }
     ],
     "alertas": {
-     "enviados30d": 11,
+     "enviados30d": 12,
      "pctRespondidos30d": 0,
-     "semResposta30d": 11,
+     "semResposta30d": 12,
      "tempoMedioMin": null
     }
    },
    {
     "nome": "Novas Receitas",
     "total": 41,
-    "concluidas": 40,
+    "concluidas": 41,
     "andamento": 0,
-    "atrasadas": 1,
+    "atrasadas": 0,
     "diasAtraso": 28,
     "noPrazo": 17,
     "avaliadas": 38,
     "pctNoPrazo": 45,
-    "tempoMedio": 0.6,
+    "tempoMedio": 0.7,
     "semanas": [
      {
       "inicio": "12/10",
@@ -293,14 +293,14 @@
      {
       "inicio": "30/11",
       "pctNoPrazo": 45,
-      "concluidas": 1
+      "concluidas": 2
      }
     ],
     "alertas": {
-     "enviados30d": 3,
+     "enviados30d": 6,
      "pctRespondidos30d": 67,
-     "semResposta30d": 1,
-     "tempoMedioMin": 176
+     "semResposta30d": 2,
+     "tempoMedioMin": 88
     }
    },
    {
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 8,
+     "enviados30d": 12,
      "pctRespondidos30d": 0,
-     "semResposta30d": 8,
+     "semResposta30d": 12,
      "tempoMedioMin": null
     }
    }
