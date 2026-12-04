@@ -39,7 +39,7 @@
       var v = vagas[i], d;
       try { d = await api({ r: "vaga", id: v.id }); } catch (e) { continue; }
       var novos = pipelineLista(d.pipeline).filter(function (c) {
-        return c.fonte_publico && c.etapa === "Inscrito" && (!desde || String(c.desde) > desde);
+        return (c.fonte === "publico" || c.fonte_publico) && c.etapa === "Inscrito" && (!desde || String(c.desde) > desde);
       });
       if (novos.length) grupos.push({ vaga: v, novos: novos });
     }
