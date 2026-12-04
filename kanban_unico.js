@@ -34,7 +34,14 @@
     return "Em andamento";
   }
   function linhas(el) {
-    return el.innerText.split("\n").map(function (x) { return x.trim(); }).filter(Boolean);
+    var out = [];
+    el.querySelectorAll("*").forEach(function (e) {
+      if (e.children.length) return;
+      if (e.tagName === "BUTTON" || e.tagName === "SELECT" || e.tagName === "INPUT") return;
+      var t = e.textContent.replace(/\s+/g, " ").trim();
+      if (t && !/^Ver no SharePoint/i.test(t)) out.push(t);
+    });
+    return out;
   }
 
   function coletar() {
@@ -111,7 +118,19 @@
     });
   }
 
-  function recarregar() { itens = coletar(); desenhar(); }
+  function recarregar() {
+    itens = coletar(); desenhar();
+    var temCob = itens.some(function (i) { return i.assunto !== "Implantação"; });
+    if (!temCob && typeof window.renderCoberturas === "function") {
+      try { window.renderCoberturas(); } catch (e) {}
+      [1500, 4000].forEach(function (ms) {
+        setTimeout(function () {
+          var p = document.getElementById("panel-kanbanunico");
+          if (p && p.classList.contains("active")) { itens = coletar(); desenhar(); }
+        }, ms);
+      });
+    }
+  }
 
   function abrir() {
     document.querySelectorAll(".tab.active").forEach(function (t) { t.classList.remove("active"); });
