@@ -1,18 +1,18 @@
 {
- "geradoEm": "2026-12-03T12:10:34.737Z",
+ "geradoEm": "2026-12-04T07:51:20.435Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
-   "concluidas": 92,
+   "concluidas": 99,
    "andamento": 27,
-   "atrasadas": 22,
-   "diasAtraso": 236,
+   "atrasadas": 15,
+   "diasAtraso": 251,
    "noPrazo": 49,
    "avaliadas": 103,
    "pctNoPrazo": 48,
-   "tempoMedio": -1.4,
+   "tempoMedio": -1.1,
    "semanas": [
     {
      "inicio": "12/10",
@@ -52,28 +52,28 @@
     {
      "inicio": "30/11",
      "pctNoPrazo": 48,
-     "concluidas": 1
+     "concluidas": 8
     }
    ],
    "alertas": {
-    "enviados30d": 55,
-    "pctRespondidos30d": 5,
-    "semResposta30d": 52,
-    "tempoMedioMin": 119
+    "enviados30d": 82,
+    "pctRespondidos30d": 12,
+    "semResposta30d": 72,
+    "tempoMedioMin": 71
    }
   },
   "areas": [
    {
     "nome": "Atividades Físicas",
     "total": 180,
-    "concluidas": 32,
+    "concluidas": 39,
     "andamento": 22,
-    "atrasadas": 12,
-    "diasAtraso": 133,
+    "atrasadas": 5,
+    "diasAtraso": 138,
     "noPrazo": 18,
     "avaliadas": 38,
     "pctNoPrazo": 47,
-    "tempoMedio": -2.2,
+    "tempoMedio": -1.1,
     "semanas": [
      {
       "inicio": "12/10",
@@ -113,14 +113,14 @@
      {
       "inicio": "30/11",
       "pctNoPrazo": 47,
-      "concluidas": 0
+      "concluidas": 7
      }
     ],
     "alertas": {
-     "enviados30d": 34,
-     "pctRespondidos30d": 0,
-     "semResposta30d": 34,
-     "tempoMedioMin": null
+     "enviados30d": 52,
+     "pctRespondidos30d": 13,
+     "semResposta30d": 45,
+     "tempoMedioMin": 50
     }
    },
    {
@@ -129,7 +129,7 @@
     "concluidas": 6,
     "andamento": 0,
     "atrasadas": 4,
-    "diasAtraso": 43,
+    "diasAtraso": 47,
     "noPrazo": 1,
     "avaliadas": 9,
     "pctNoPrazo": 11,
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 4,
-     "pctRespondidos30d": 25,
-     "semResposta30d": 3,
+     "enviados30d": 8,
+     "pctRespondidos30d": 13,
+     "semResposta30d": 7,
      "tempoMedioMin": 4
     }
    },
@@ -189,7 +189,7 @@
     "concluidas": 1,
     "andamento": 0,
     "atrasadas": 1,
-    "diasAtraso": 21,
+    "diasAtraso": 22,
     "noPrazo": 0,
     "avaliadas": 1,
     "pctNoPrazo": 0,
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 10,
+     "enviados30d": 11,
      "pctRespondidos30d": 0,
-     "semResposta30d": 10,
+     "semResposta30d": 11,
      "tempoMedioMin": null
     }
    },
@@ -249,7 +249,7 @@
     "concluidas": 40,
     "andamento": 0,
     "atrasadas": 1,
-    "diasAtraso": 27,
+    "diasAtraso": 28,
     "noPrazo": 17,
     "avaliadas": 38,
     "pctNoPrazo": 45,
@@ -309,7 +309,7 @@
     "concluidas": 13,
     "andamento": 5,
     "atrasadas": 4,
-    "diasAtraso": 12,
+    "diasAtraso": 16,
     "noPrazo": 13,
     "avaliadas": 17,
     "pctNoPrazo": 76,
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 4,
+     "enviados30d": 8,
      "pctRespondidos30d": 0,
-     "semResposta30d": 4,
+     "semResposta30d": 8,
      "tempoMedioMin": null
     }
    }
