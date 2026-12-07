@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T01:21:40.857Z",
+ "geradoEm": "2026-12-07T23:27:46.619Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -7,18 +7,13 @@
    "total": 369,
    "concluidas": 100,
    "andamento": 27,
-   "atrasadas": 14,
-   "diasAtraso": 265,
+   "atrasadas": 16,
+   "diasAtraso": 299,
    "noPrazo": 49,
-   "avaliadas": 103,
-   "pctNoPrazo": 48,
+   "avaliadas": 105,
+   "pctNoPrazo": 47,
    "tempoMedio": -1,
    "semanas": [
-    {
-     "inicio": "12/10",
-     "pctNoPrazo": 16,
-     "concluidas": 1
-    },
     {
      "inicio": "19/10",
      "pctNoPrazo": 18,
@@ -51,14 +46,19 @@
     },
     {
      "inicio": "30/11",
-     "pctNoPrazo": 48,
+     "pctNoPrazo": 47,
      "concluidas": 9
+    },
+    {
+     "inicio": "07/12",
+     "pctNoPrazo": 47,
+     "concluidas": 0
     }
    ],
    "alertas": {
-    "enviados30d": 98,
-    "pctRespondidos30d": 12,
-    "semResposta30d": 86,
+    "enviados30d": 113,
+    "pctRespondidos30d": 11,
+    "semResposta30d": 101,
     "tempoMedioMin": 59
    }
   },
@@ -68,18 +68,13 @@
     "total": 180,
     "concluidas": 39,
     "andamento": 22,
-    "atrasadas": 5,
-    "diasAtraso": 143,
+    "atrasadas": 6,
+    "diasAtraso": 156,
     "noPrazo": 18,
-    "avaliadas": 38,
-    "pctNoPrazo": 47,
+    "avaliadas": 39,
+    "pctNoPrazo": 46,
     "tempoMedio": -1.1,
     "semanas": [
-     {
-      "inicio": "12/10",
-      "pctNoPrazo": 22,
-      "concluidas": 1
-     },
      {
       "inicio": "19/10",
       "pctNoPrazo": 30,
@@ -112,14 +107,19 @@
      },
      {
       "inicio": "30/11",
-      "pctNoPrazo": 47,
+      "pctNoPrazo": 46,
       "concluidas": 7
+     },
+     {
+      "inicio": "07/12",
+      "pctNoPrazo": 46,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 56,
-     "pctRespondidos30d": 13,
-     "semResposta30d": 49,
+     "enviados30d": 62,
+     "pctRespondidos30d": 11,
+     "semResposta30d": 55,
      "tempoMedioMin": 50
     }
    },
@@ -129,17 +129,12 @@
     "concluidas": 6,
     "andamento": 0,
     "atrasadas": 4,
-    "diasAtraso": 51,
+    "diasAtraso": 59,
     "noPrazo": 1,
     "avaliadas": 9,
     "pctNoPrazo": 11,
     "tempoMedio": 1.8,
     "semanas": [
-     {
-      "inicio": "12/10",
-      "pctNoPrazo": 0,
-      "concluidas": 0
-     },
      {
       "inicio": "19/10",
       "pctNoPrazo": 0,
@@ -174,12 +169,17 @@
       "inicio": "30/11",
       "pctNoPrazo": 11,
       "concluidas": 0
+     },
+     {
+      "inicio": "07/12",
+      "pctNoPrazo": 11,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 12,
-     "pctRespondidos30d": 8,
-     "semResposta30d": 11,
+     "enviados30d": 16,
+     "pctRespondidos30d": 6,
+     "semResposta30d": 15,
      "tempoMedioMin": 4
     }
    },
@@ -188,18 +188,13 @@
     "total": 12,
     "concluidas": 1,
     "andamento": 0,
-    "atrasadas": 1,
-    "diasAtraso": 23,
+    "atrasadas": 2,
+    "diasAtraso": 28,
     "noPrazo": 0,
-    "avaliadas": 1,
+    "avaliadas": 2,
     "pctNoPrazo": 0,
     "tempoMedio": null,
     "semanas": [
-     {
-      "inicio": "12/10",
-      "pctNoPrazo": null,
-      "concluidas": 0
-     },
      {
       "inicio": "19/10",
       "pctNoPrazo": null,
@@ -234,12 +229,17 @@
       "inicio": "30/11",
       "pctNoPrazo": 0,
       "concluidas": 0
+     },
+     {
+      "inicio": "07/12",
+      "pctNoPrazo": 0,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 12,
+     "enviados30d": 13,
      "pctRespondidos30d": 0,
-     "semResposta30d": 12,
+     "semResposta30d": 13,
      "tempoMedioMin": null
     }
    },
@@ -255,11 +255,6 @@
     "pctNoPrazo": 45,
     "tempoMedio": 0.7,
     "semanas": [
-     {
-      "inicio": "12/10",
-      "pctNoPrazo": 11,
-      "concluidas": 0
-     },
      {
       "inicio": "19/10",
       "pctNoPrazo": 11,
@@ -294,6 +289,11 @@
       "inicio": "30/11",
       "pctNoPrazo": 45,
       "concluidas": 2
+     },
+     {
+      "inicio": "07/12",
+      "pctNoPrazo": 45,
+      "concluidas": 0
      }
     ],
     "alertas": {
@@ -309,17 +309,12 @@
     "concluidas": 13,
     "andamento": 5,
     "atrasadas": 4,
-    "diasAtraso": 20,
+    "diasAtraso": 28,
     "noPrazo": 13,
     "avaliadas": 17,
     "pctNoPrazo": 76,
     "tempoMedio": -7,
     "semanas": [
-     {
-      "inicio": "12/10",
-      "pctNoPrazo": 100,
-      "concluidas": 0
-     },
      {
       "inicio": "19/10",
       "pctNoPrazo": 100,
@@ -354,12 +349,17 @@
       "inicio": "30/11",
       "pctNoPrazo": 76,
       "concluidas": 0
+     },
+     {
+      "inicio": "07/12",
+      "pctNoPrazo": 76,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 12,
+     "enviados30d": 16,
      "pctRespondidos30d": 0,
-     "semResposta30d": 12,
+     "semResposta30d": 16,
      "tempoMedioMin": null
     }
    }
@@ -442,11 +442,6 @@
    "serie": "semanal",
    "meses": [
     {
-     "inicio": "26/10",
-     "pctNoPrazo": 50,
-     "concluidas": 8
-    },
-    {
      "inicio": "02/11",
      "pctNoPrazo": 23,
      "concluidas": 191
@@ -468,6 +463,11 @@
     },
     {
      "inicio": "30/11",
+     "pctNoPrazo": null,
+     "concluidas": 0
+    },
+    {
+     "inicio": "07/12",
      "pctNoPrazo": null,
      "concluidas": 0
     }
