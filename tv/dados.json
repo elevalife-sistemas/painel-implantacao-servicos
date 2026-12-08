@@ -1,17 +1,17 @@
 {
- "geradoEm": "2026-12-08T08:26:16.179Z",
+ "geradoEm": "2026-12-08T21:39:02.115Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
    "concluidas": 100,
-   "andamento": 27,
-   "atrasadas": 16,
-   "diasAtraso": 315,
+   "andamento": 28,
+   "atrasadas": 14,
+   "diasAtraso": 307,
    "noPrazo": 49,
-   "avaliadas": 105,
-   "pctNoPrazo": 47,
+   "avaliadas": 103,
+   "pctNoPrazo": 48,
    "tempoMedio": -1,
    "semanas": [
     {
@@ -46,19 +46,19 @@
     },
     {
      "inicio": "30/11",
-     "pctNoPrazo": 47,
+     "pctNoPrazo": 48,
      "concluidas": 9
     },
     {
      "inicio": "07/12",
-     "pctNoPrazo": 47,
+     "pctNoPrazo": 48,
      "concluidas": 0
     }
    ],
    "alertas": {
-    "enviados30d": 113,
-    "pctRespondidos30d": 11,
-    "semResposta30d": 101,
+    "enviados30d": 129,
+    "pctRespondidos30d": 9,
+    "semResposta30d": 117,
     "tempoMedioMin": 59
    }
   },
@@ -68,11 +68,11 @@
     "total": 180,
     "concluidas": 39,
     "andamento": 22,
-    "atrasadas": 6,
-    "diasAtraso": 162,
+    "atrasadas": 5,
+    "diasAtraso": 158,
     "noPrazo": 18,
-    "avaliadas": 39,
-    "pctNoPrazo": 46,
+    "avaliadas": 38,
+    "pctNoPrazo": 47,
     "tempoMedio": -1.1,
     "semanas": [
      {
@@ -107,19 +107,19 @@
      },
      {
       "inicio": "30/11",
-      "pctNoPrazo": 46,
+      "pctNoPrazo": 47,
       "concluidas": 7
      },
      {
       "inicio": "07/12",
-      "pctNoPrazo": 46,
+      "pctNoPrazo": 47,
       "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 62,
-     "pctRespondidos30d": 11,
-     "semResposta30d": 55,
+     "enviados30d": 68,
+     "pctRespondidos30d": 10,
+     "semResposta30d": 61,
      "tempoMedioMin": 50
     }
    },
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 16,
-     "pctRespondidos30d": 6,
-     "semResposta30d": 15,
+     "enviados30d": 20,
+     "pctRespondidos30d": 5,
+     "semResposta30d": 19,
      "tempoMedioMin": 4
     }
    },
@@ -188,10 +188,10 @@
     "total": 12,
     "concluidas": 1,
     "andamento": 0,
-    "atrasadas": 2,
-    "diasAtraso": 30,
+    "atrasadas": 1,
+    "diasAtraso": 26,
     "noPrazo": 0,
-    "avaliadas": 2,
+    "avaliadas": 1,
     "pctNoPrazo": 0,
     "tempoMedio": null,
     "semanas": [
@@ -227,7 +227,7 @@
      },
      {
       "inicio": "30/11",
-      "pctNoPrazo": 0,
+      "pctNoPrazo": null,
       "concluidas": 0
      },
      {
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 13,
+     "enviados30d": 15,
      "pctRespondidos30d": 0,
-     "semResposta30d": 13,
+     "semResposta30d": 15,
      "tempoMedioMin": null
     }
    },
@@ -307,7 +307,7 @@
     "nome": "Recursos Humanos",
     "total": 71,
     "concluidas": 13,
-    "andamento": 5,
+    "andamento": 6,
     "atrasadas": 4,
     "diasAtraso": 32,
     "noPrazo": 13,
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 16,
+     "enviados30d": 20,
      "pctRespondidos30d": 0,
-     "semResposta30d": 16,
+     "semResposta30d": 20,
      "tempoMedioMin": null
     }
    }
