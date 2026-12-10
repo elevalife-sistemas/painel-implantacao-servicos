@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-09T06:08:58.599Z",
+ "geradoEm": "2026-12-10T00:27:51.503Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -8,7 +8,7 @@
    "concluidas": 100,
    "andamento": 28,
    "atrasadas": 14,
-   "diasAtraso": 321,
+   "diasAtraso": 335,
    "noPrazo": 49,
    "avaliadas": 103,
    "pctNoPrazo": 48,
@@ -56,9 +56,9 @@
     }
    ],
    "alertas": {
-    "enviados30d": 129,
-    "pctRespondidos30d": 9,
-    "semResposta30d": 117,
+    "enviados30d": 145,
+    "pctRespondidos30d": 8,
+    "semResposta30d": 133,
     "tempoMedioMin": 59
    }
   },
@@ -69,7 +69,7 @@
     "concluidas": 39,
     "andamento": 22,
     "atrasadas": 5,
-    "diasAtraso": 163,
+    "diasAtraso": 168,
     "noPrazo": 18,
     "avaliadas": 38,
     "pctNoPrazo": 47,
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 68,
-     "pctRespondidos30d": 10,
-     "semResposta30d": 61,
+     "enviados30d": 74,
+     "pctRespondidos30d": 9,
+     "semResposta30d": 67,
      "tempoMedioMin": 50
     }
    },
@@ -129,7 +129,7 @@
     "concluidas": 6,
     "andamento": 0,
     "atrasadas": 4,
-    "diasAtraso": 67,
+    "diasAtraso": 71,
     "noPrazo": 1,
     "avaliadas": 9,
     "pctNoPrazo": 11,
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 20,
-     "pctRespondidos30d": 5,
-     "semResposta30d": 19,
+     "enviados30d": 24,
+     "pctRespondidos30d": 4,
+     "semResposta30d": 23,
      "tempoMedioMin": 4
     }
    },
@@ -189,7 +189,7 @@
     "concluidas": 1,
     "andamento": 0,
     "atrasadas": 1,
-    "diasAtraso": 27,
+    "diasAtraso": 28,
     "noPrazo": 0,
     "avaliadas": 1,
     "pctNoPrazo": 0,
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 15,
+     "enviados30d": 17,
      "pctRespondidos30d": 0,
-     "semResposta30d": 15,
+     "semResposta30d": 17,
      "tempoMedioMin": null
     }
    },
@@ -309,7 +309,7 @@
     "concluidas": 13,
     "andamento": 6,
     "atrasadas": 4,
-    "diasAtraso": 36,
+    "diasAtraso": 40,
     "noPrazo": 13,
     "avaliadas": 17,
     "pctNoPrazo": 76,
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 20,
+     "enviados30d": 24,
      "pctRespondidos30d": 0,
-     "semResposta30d": 20,
+     "semResposta30d": 24,
      "tempoMedioMin": null
     }
    }
