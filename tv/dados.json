@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-10T00:27:51.503Z",
+ "geradoEm": "2026-12-11T02:57:53.749Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -8,7 +8,7 @@
    "concluidas": 100,
    "andamento": 28,
    "atrasadas": 14,
-   "diasAtraso": 335,
+   "diasAtraso": 349,
    "noPrazo": 49,
    "avaliadas": 103,
    "pctNoPrazo": 48,
@@ -56,9 +56,9 @@
     }
    ],
    "alertas": {
-    "enviados30d": 145,
+    "enviados30d": 159,
     "pctRespondidos30d": 8,
-    "semResposta30d": 133,
+    "semResposta30d": 147,
     "tempoMedioMin": 59
    }
   },
@@ -69,7 +69,7 @@
     "concluidas": 39,
     "andamento": 22,
     "atrasadas": 5,
-    "diasAtraso": 168,
+    "diasAtraso": 173,
     "noPrazo": 18,
     "avaliadas": 38,
     "pctNoPrazo": 47,
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 74,
+     "enviados30d": 79,
      "pctRespondidos30d": 9,
-     "semResposta30d": 67,
+     "semResposta30d": 72,
      "tempoMedioMin": 50
     }
    },
@@ -129,7 +129,7 @@
     "concluidas": 6,
     "andamento": 0,
     "atrasadas": 4,
-    "diasAtraso": 71,
+    "diasAtraso": 75,
     "noPrazo": 1,
     "avaliadas": 9,
     "pctNoPrazo": 11,
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 24,
+     "enviados30d": 28,
      "pctRespondidos30d": 4,
-     "semResposta30d": 23,
+     "semResposta30d": 27,
      "tempoMedioMin": 4
     }
    },
@@ -189,7 +189,7 @@
     "concluidas": 1,
     "andamento": 0,
     "atrasadas": 1,
-    "diasAtraso": 28,
+    "diasAtraso": 29,
     "noPrazo": 0,
     "avaliadas": 1,
     "pctNoPrazo": 0,
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 17,
+     "enviados30d": 18,
      "pctRespondidos30d": 0,
-     "semResposta30d": 17,
+     "semResposta30d": 18,
      "tempoMedioMin": null
     }
    },
@@ -309,7 +309,7 @@
     "concluidas": 13,
     "andamento": 6,
     "atrasadas": 4,
-    "diasAtraso": 40,
+    "diasAtraso": 44,
     "noPrazo": 13,
     "avaliadas": 17,
     "pctNoPrazo": 76,
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 24,
+     "enviados30d": 28,
      "pctRespondidos30d": 0,
-     "semResposta30d": 24,
+     "semResposta30d": 28,
      "tempoMedioMin": null
     }
    }
