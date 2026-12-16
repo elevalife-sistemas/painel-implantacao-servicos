@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T04:36:48.348Z",
+ "geradoEm": "2026-12-16T19:43:50.176Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -56,9 +56,9 @@
     }
    ],
    "alertas": {
-    "enviados30d": 200,
+    "enviados30d": 210,
     "pctRespondidos30d": 6,
-    "semResposta30d": 188,
+    "semResposta30d": 198,
     "tempoMedioMin": 59
    }
   },
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 95,
+     "enviados30d": 101,
      "pctRespondidos30d": 7,
-     "semResposta30d": 88,
+     "semResposta30d": 94,
      "tempoMedioMin": 50
     }
    },
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 21,
+     "enviados30d": 22,
      "pctRespondidos30d": 0,
-     "semResposta30d": 21,
+     "semResposta30d": 22,
      "tempoMedioMin": null
     }
    },
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 38,
+     "enviados30d": 41,
      "pctRespondidos30d": 0,
-     "semResposta30d": 38,
+     "semResposta30d": 41,
      "tempoMedioMin": null
     }
    }
