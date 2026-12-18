@@ -57,10 +57,23 @@
     });
     var dados = [];
     try { dados = (window.coberturaHistoricoData || []); } catch (e) {}
+    var low = function (e) { return String(e || "").toLowerCase(); };
+    var selR = []; try { selR = (window.selectedResponsaveis || []).map(low); } catch (e) {}
+    var admins = []; try { admins = (window.COB_ADMINS || []).map(low); } catch (e) {}
+    var selAdmin = selR.some(function (e) { return admins.indexOf(e) !== -1; });
     var vis = (typeof window.cobVisivelParaMim === "function") ? window.cobVisivelParaMim : function () { return true; };
     dados.forEach(function (f) {
       if (!f || (f.__id && String(f.__id).indexOf("aval-") === 0)) return;
       var ok = true; try { ok = vis(f); } catch (e) {}
+      // Filtro de responsavel: Gisleiny e Joao (admins) enxergam TODAS as solicitacoes;
+      // para os demais, vale quem consta como responsavel (1o, 2o ou 3o).
+      if (selR.length) {
+        if (selAdmin) ok = true;
+        else {
+          var resp = [f.EmailResponsavel, f.EmailResponsavel2, f.EmailResponsavel3].map(function (e) { return String(e || "").toLowerCase(); });
+          ok = selR.some(function (e) { return resp.indexOf(e) !== -1; });
+        }
+      }
       if (!ok) return;
       var stOrig = f.StatusSolicitacao || "Registrada";
       var aum = f.MotivoSubstituicao === "Aumento de Quadro";
