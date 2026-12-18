@@ -182,3 +182,44 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
 })();
+
+/* Ajuste dos filtros do Kanban (clientes/responsavel):
+   - "Limpar" passa a deixar TODOS desmarcados (antes o sistema remarcava tudo logo em seguida);
+   - filtro de responsavel considera tambem o 2o e 3o responsaveis e ignora maiusculas. */
+(function () {
+  var KEY = "clientsCleared";
+  function flag(v) { try { if (v === undefined) return localStorage.getItem(KEY) === "1"; if (v) localStorage.setItem(KEY, "1"); else localStorage.removeItem(KEY); } catch (e) {} return false; }
+  function pronto() { return typeof window.refreshClientFilter === "function" && typeof window.clearAllClients === "function" && typeof window.itemsForResponsaveis === "function"; }
+  function aplicar() {
+    var oRefresh = window.refreshClientFilter, oClear = window.clearAllClients, oAll = window.selectAllClients, oTog = window.toggleClientSelection;
+    window.refreshClientFilter = function () {
+      var vazio = flag() && window.selectedClients && window.selectedClients.length === 0;
+      oRefresh.apply(this, arguments);
+      if (vazio) {
+        window.selectedClients = [];
+        if (typeof window.saveSelectedClients === "function") window.saveSelectedClients();
+        document.querySelectorAll("#clientFilterList input[type=checkbox]").forEach(function (i) { i.checked = false; });
+        var lb = document.getElementById("clientFilterLabel");
+        if (lb) lb.textContent = "Nenhum cliente selecionado";
+      }
+    };
+    window.clearAllClients = function () { flag(true); return oClear.apply(this, arguments); };
+    window.selectAllClients = function () { flag(false); return oAll.apply(this, arguments); };
+    window.toggleClientSelection = function (c, checked) { if (checked) flag(false); return oTog.apply(this, arguments); };
+    function emails(it) { return [it.emailResponsavel, it.emailResponsavel2, it.emailResponsavel3].filter(Boolean).map(function (e) { return String(e).toLowerCase(); }); }
+    window.itemsForResponsaveis = function (items) {
+      var sel = (window.selectedResponsaveis || []).map(function (e) { return String(e).toLowerCase(); });
+      if (!sel.length) return items;
+      return items.filter(function (it) { return emails(it).some(function (e) { return sel.indexOf(e) !== -1; }); });
+    };
+    if (typeof window.responsavelEmailsFromItems === "function") {
+      window.responsavelEmailsFromItems = function () {
+        var out = [];
+        (window.ITEMS || []).forEach(function (it) { [it.emailResponsavel, it.emailResponsavel2, it.emailResponsavel3].forEach(function (e) { if (e && out.indexOf(e) === -1) out.push(e); }); });
+        out.sort(function (a, b) { return window.responsavelDisplayName(a).localeCompare(window.responsavelDisplayName(b)); });
+        return out;
+      };
+    }
+  }
+  var n = 0, t = setInterval(function () { n++; if (pronto()) { clearInterval(t); aplicar(); } else if (n > 100) clearInterval(t); }, 300);
+})();
