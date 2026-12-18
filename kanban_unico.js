@@ -55,18 +55,33 @@
         out.push({ assunto: "Implantação", st: st, t: l[0] || "", sub: l.slice(1, 4), el: c });
       });
     });
-    var b2 = document.getElementById("coberturasBoard");
-    if (b2) Array.prototype.forEach.call(b2.children, function (col) {
-      var nome = (col.innerText.split("\n")[0] || "");
-      var st = mapaCob(nome);
-      col.querySelectorAll(".card").forEach(function (c) {
-        var txt = c.innerText;
-        var l = linhas(c);
-        var aum = /AUMENTO DE/i.test(txt);
-        out.push({ assunto: aum ? "Aumento de Quadro" : "Substituição", st: st, t: l[0] || "", sub: l.slice(1, 4), el: c });
-      });
+    var dados = [];
+    try { dados = (window.coberturaHistoricoData || []); } catch (e) {}
+    var vis = (typeof window.cobVisivelParaMim === "function") ? window.cobVisivelParaMim : function () { return true; };
+    dados.forEach(function (f) {
+      if (!f || (f.__id && String(f.__id).indexOf("aval-") === 0)) return;
+      var ok = true; try { ok = vis(f); } catch (e) {}
+      if (!ok) return;
+      var stOrig = f.StatusSolicitacao || "Registrada";
+      var aum = f.MotivoSubstituicao === "Aumento de Quadro";
+      var prazo = f.PrazoConclusao ? "Prazo: " + new Date(f.PrazoConclusao).toLocaleDateString("pt-BR") : "Sem prazo definido";
+      var sub = [];
+      if (!aum && f.MotivoSubstituicao) sub.push(f.MotivoSubstituicao);
+      if (f.ProfissionalTitular) sub.push("Titular: " + f.ProfissionalTitular);
+      sub.push(stOrig + " · " + prazo);
+      out.push({ assunto: aum ? "Aumento de Quadro" : "Substituição", st: mapaCob(stOrig), t: f.Cliente || f.Area || f.Title || "Solicitação", sub: sub, id: f.__id });
     });
     return out;
+  }
+  function abrirOriginal(it) {
+    if (it.el && document.body.contains(it.el)) { it.el.click(); return; }
+    if (it.id != null) {
+      var q = function () { return document.querySelector('#coberturasBoard .card[data-id="' + String(it.id).replace(/"/g, "") + '"]'); };
+      var c = q();
+      if (!c && typeof window.buildCoberturasBoard === "function") { try { window.buildCoberturasBoard(); } catch (e) {} c = q(); }
+      if (c) { c.click(); return; }
+    }
+    if (typeof window.showToast === "function") window.showToast("Abra a tela de Solicitações para ver este card.");
   }
 
   function painel() {
@@ -113,7 +128,7 @@
     p.querySelectorAll(".ku-card").forEach(function (e) {
       e.onclick = function () {
         var it = itens[Number(e.getAttribute("data-n"))];
-        if (it && it.el && document.body.contains(it.el)) it.el.click(); else { recarregar(); }
+        if (it) abrirOriginal(it);
       };
     });
   }
@@ -121,16 +136,16 @@
   var pollId = null;
   function recarregar() {
     itens = coletar(); desenhar();
+    try { if (typeof window.loadCoberturaHistorico === "function") { var pr = window.loadCoberturaHistorico(); if (pr && pr.then) pr.then(function () { itens = coletar(); desenhar(); }); } } catch (e) {}
     if (pollId) clearInterval(pollId);
-    var n = 0;
+    var n = 0, ult = "";
     pollId = setInterval(function () {
       n++;
       var p = document.getElementById("panel-kanbanunico");
-      if (!p || !p.classList.contains("active") || n > 25) { clearInterval(pollId); pollId = null; return; }
-      var tem = document.querySelectorAll("#coberturasBoard .card").length;
-      var mostrado = itens.filter(function (i) { return i.assunto !== "Implanta\u00e7\u00e3o"; }).length;
-      if (tem && tem !== mostrado) { itens = coletar(); desenhar(); }
-      else if (!tem && typeof window.renderCoberturas === "function" && n % 3 === 0) { try { window.renderCoberturas(); } catch (e) {} }
+      if (!p || !p.classList.contains("active") || n > 40) { clearInterval(pollId); pollId = null; return; }
+      var novo = coletar();
+      var ass = novo.map(function (i) { return i.assunto[0] + i.st + (i.id || i.t); }).join("|");
+      if (ass !== ult) { ult = ass; itens = novo; desenhar(); }
     }, 2000);
   }
 
