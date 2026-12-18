@@ -3,11 +3,11 @@
 (function () {
   var URL_API = "https://elevalife-ats.vercel.app/api/ats";
   var URL_PUB = "https://elevalife-ats.vercel.app/vagas.html";
-  var PILOTO = ["cristiano@elevalife.com.br"];
+  var PILOTO = ["cristiano@elevalife.com.br", "gisleiny@elevalife.com.br"];
   var estado = null; // { sim, nome, tel, email, achado, entrevista }
 
   function email() { try { return String(window.CURRENT_USER_EMAIL || "").toLowerCase(); } catch (e) { return ""; } }
-  function liberado() { return window.INDICACAO_TODOS === true || PILOTO.indexOf(email()) >= 0; }
+  function liberado() { return true; }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function dig(s) { return String(s || "").replace(/\D/g, ""); }
   function toast(m, err) { if (typeof showToast === "function") showToast(m, !!err); else alert(m); }

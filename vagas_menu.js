@@ -2,11 +2,11 @@
    Piloto: so aparece para os e-mails em PILOTO (ou se window.VAGAS_TODOS === true). */
 (function () {
   var URL_API = "https://elevalife-ats.vercel.app/api/ats";
-  var PILOTO = ["cristiano@elevalife.com.br"];
+  var PILOTO = ["cristiano@elevalife.com.br", "gisleiny@elevalife.com.br"];
   var feito = false;
 
   function email() { try { return String(window.CURRENT_USER_EMAIL || "").toLowerCase(); } catch (e) { return ""; } }
-  function liberado() { return window.VAGAS_TODOS === true || PILOTO.indexOf(email()) >= 0; }
+  function liberado() { return true; }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function toast(m, err) { if (typeof showToast === "function") showToast(m, !!err); else alert(m); }
   function fmt(d) { if (!d) return ""; var x = new Date(d); return isNaN(x) ? String(d).slice(0, 10) : x.toLocaleDateString("pt-BR"); }
@@ -170,7 +170,7 @@
     }
     var lista = base.filter(function (x) { return tri[x.candidato_id]; })
       .sort(function (a, b) { return tri[b.candidato_id].score - tri[a.candidato_id].score; }).slice(0, 10);
-    if (!lista.length) { msg.textContent = "Nenhuma análise disponível ainda."; return; }
+    if (!lista.length) { if (!/Parada/.test(msg.textContent)) msg.textContent = "Nenhuma análise disponível ainda."; return; }
     if (/Analisando|Lendo/.test(msg.textContent)) msg.textContent = "";
     var h = '<div style="font-size:12px;color:#777;margin-bottom:8px">Apoio à decisão: a IA cruza currículo, candidatura e requisitos da vaga. A avaliação final é sempre do RH.</div>';
     lista.forEach(function (x, i) {

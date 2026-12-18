@@ -1,7 +1,7 @@
 /* kanban_unico.js v1 - Kanban unico (Implantacao + Substituicao/Aumento de Quadro) por status.
    Espelha os dois quadros existentes; clicar no card abre o card original. Piloto: so PILOTO. */
 (function () {
-  var PILOTO = ["cristiano@elevalife.com.br"];
+  var PILOTO = ["cristiano@elevalife.com.br", "gisleiny@elevalife.com.br"];
   var COLS = ["A fazer", "Em andamento", "Atrasado", "Concluído"];
   var ASSUNTOS = [
     { k: "Todos", cor: "#6e1423" },
@@ -13,7 +13,7 @@
   var filtro = "Todos", itens = [], extra = {};
 
   function email() { try { return String(window.CURRENT_USER_EMAIL || "").toLowerCase(); } catch (e) { return ""; } }
-  function liberado() { return window.KANBAN_UNICO_TODOS === true || PILOTO.indexOf(email()) >= 0; }
+  function liberado() { return true; }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
   function corDe(k) { var a = ASSUNTOS.filter(function (x) { return x.k === k; })[0]; return a ? a.cor : "#555"; }
