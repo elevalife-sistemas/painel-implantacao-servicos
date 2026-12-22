@@ -1,18 +1,18 @@
 {
- "geradoEm": "2026-12-22T01:52:06.499Z",
+ "geradoEm": "2026-12-22T17:19:43.835Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
-   "concluidas": 151,
-   "andamento": 27,
-   "atrasadas": 6,
-   "diasAtraso": 342,
-   "noPrazo": 74,
-   "avaliadas": 126,
+   "concluidas": 163,
+   "andamento": 47,
+   "atrasadas": 3,
+   "diasAtraso": 343,
+   "noPrazo": 76,
+   "avaliadas": 128,
    "pctNoPrazo": 59,
-   "tempoMedio": -0.3,
+   "tempoMedio": -0.1,
    "semanas": [
     {
      "inicio": "02/11",
@@ -52,13 +52,13 @@
     {
      "inicio": "21/12",
      "pctNoPrazo": 59,
-     "concluidas": 0
+     "concluidas": 12
     }
    ],
    "alertas": {
-    "enviados30d": 225,
+    "enviados30d": 231,
     "pctRespondidos30d": 5,
-    "semResposta30d": 213,
+    "semResposta30d": 219,
     "tempoMedioMin": 59
    }
   },
@@ -66,14 +66,14 @@
    {
     "nome": "Atividades Físicas",
     "total": 180,
-    "concluidas": 50,
+    "concluidas": 52,
     "andamento": 22,
-    "atrasadas": 3,
-    "diasAtraso": 225,
+    "atrasadas": 1,
+    "diasAtraso": 226,
     "noPrazo": 22,
     "avaliadas": 43,
     "pctNoPrazo": 51,
-    "tempoMedio": 1.3,
+    "tempoMedio": 2.3,
     "semanas": [
      {
       "inicio": "02/11",
@@ -113,27 +113,27 @@
      {
       "inicio": "21/12",
       "pctNoPrazo": 51,
-      "concluidas": 0
+      "concluidas": 2
      }
     ],
     "alertas": {
-     "enviados30d": 107,
-     "pctRespondidos30d": 7,
-     "semResposta30d": 100,
+     "enviados30d": 110,
+     "pctRespondidos30d": 6,
+     "semResposta30d": 103,
      "tempoMedioMin": 50
     }
    },
    {
     "nome": "Departamento Pessoal",
     "total": 65,
-    "concluidas": 19,
-    "andamento": 3,
-    "atrasadas": 1,
+    "concluidas": 29,
+    "andamento": 23,
+    "atrasadas": 0,
     "diasAtraso": 55,
-    "noPrazo": 9,
-    "avaliadas": 15,
-    "pctNoPrazo": 60,
-    "tempoMedio": 1.4,
+    "noPrazo": 11,
+    "avaliadas": 17,
+    "pctNoPrazo": 65,
+    "tempoMedio": -0.1,
     "semanas": [
      {
       "inicio": "02/11",
@@ -172,14 +172,14 @@
      },
      {
       "inicio": "21/12",
-      "pctNoPrazo": 60,
-      "concluidas": 0
+      "pctNoPrazo": 65,
+      "concluidas": 10
      }
     ],
     "alertas": {
-     "enviados30d": 42,
+     "enviados30d": 43,
      "pctRespondidos30d": 2,
-     "semResposta30d": 41,
+     "semResposta30d": 42,
      "tempoMedioMin": 4
     }
    },
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 50,
+     "enviados30d": 52,
      "pctRespondidos30d": 0,
-     "semResposta30d": 50,
+     "semResposta30d": 52,
      "tempoMedioMin": null
     }
    }
