@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T01:59:48.095Z",
+ "geradoEm": "2026-12-25T16:56:55.750Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -56,10 +56,10 @@
     }
    ],
    "alertas": {
-    "enviados30d": 231,
-    "pctRespondidos30d": 5,
-    "semResposta30d": 220,
-    "tempoMedioMin": 62
+    "enviados30d": 228,
+    "pctRespondidos30d": 4,
+    "semResposta30d": 218,
+    "tempoMedioMin": 35
    }
   },
   "areas": [
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 109,
-     "pctRespondidos30d": 6,
-     "semResposta30d": 102,
+     "enviados30d": 107,
+     "pctRespondidos30d": 7,
+     "semResposta30d": 100,
      "tempoMedioMin": 50
     }
    },
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 44,
+     "enviados30d": 43,
      "pctRespondidos30d": 2,
-     "semResposta30d": 43,
+     "semResposta30d": 42,
      "tempoMedioMin": 4
     }
    },
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 18,
+     "enviados30d": 17,
      "pctRespondidos30d": 0,
-     "semResposta30d": 18,
+     "semResposta30d": 17,
      "tempoMedioMin": null
     }
    },
@@ -297,10 +297,10 @@
      }
     ],
     "alertas": {
-     "enviados30d": 4,
-     "pctRespondidos30d": 75,
+     "enviados30d": 3,
+     "pctRespondidos30d": 67,
      "semResposta30d": 1,
-     "tempoMedioMin": 110
+     "tempoMedioMin": 0
     }
    },
    {
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 56,
+     "enviados30d": 58,
      "pctRespondidos30d": 0,
-     "semResposta30d": 56,
+     "semResposta30d": 58,
      "tempoMedioMin": null
     }
    }
