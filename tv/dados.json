@@ -1,24 +1,19 @@
 {
- "geradoEm": "2026-12-26T01:55:28.688Z",
+ "geradoEm": "2026-12-28T20:28:10.870Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
    "concluidas": 163,
-   "andamento": 47,
-   "atrasadas": 3,
-   "diasAtraso": 355,
+   "andamento": 45,
+   "atrasadas": 10,
+   "diasAtraso": 396,
    "noPrazo": 76,
-   "avaliadas": 128,
-   "pctNoPrazo": 59,
+   "avaliadas": 135,
+   "pctNoPrazo": 56,
    "tempoMedio": -0.1,
    "semanas": [
-    {
-     "inicio": "02/11",
-     "pctNoPrazo": 46,
-     "concluidas": 20
-    },
     {
      "inicio": "09/11",
      "pctNoPrazo": 53,
@@ -51,15 +46,20 @@
     },
     {
      "inicio": "21/12",
-     "pctNoPrazo": 59,
+     "pctNoPrazo": 56,
      "concluidas": 12
+    },
+    {
+     "inicio": "28/12",
+     "pctNoPrazo": 56,
+     "concluidas": 0
     }
    ],
    "alertas": {
-    "enviados30d": 228,
+    "enviados30d": 218,
     "pctRespondidos30d": 4,
-    "semResposta30d": 218,
-    "tempoMedioMin": 35
+    "semResposta30d": 209,
+    "tempoMedioMin": 39
    }
   },
   "areas": [
@@ -68,18 +68,13 @@
     "total": 180,
     "concluidas": 52,
     "andamento": 22,
-    "atrasadas": 1,
-    "diasAtraso": 230,
+    "atrasadas": 6,
+    "diasAtraso": 257,
     "noPrazo": 22,
-    "avaliadas": 43,
-    "pctNoPrazo": 51,
+    "avaliadas": 48,
+    "pctNoPrazo": 46,
     "tempoMedio": 2.3,
     "semanas": [
-     {
-      "inicio": "02/11",
-      "pctNoPrazo": 36,
-      "concluidas": 3
-     },
      {
       "inicio": "09/11",
       "pctNoPrazo": 47,
@@ -112,14 +107,19 @@
      },
      {
       "inicio": "21/12",
-      "pctNoPrazo": 51,
+      "pctNoPrazo": 46,
       "concluidas": 2
+     },
+     {
+      "inicio": "28/12",
+      "pctNoPrazo": 46,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 107,
+     "enviados30d": 98,
      "pctRespondidos30d": 7,
-     "semResposta30d": 100,
+     "semResposta30d": 91,
      "tempoMedioMin": 50
     }
    },
@@ -127,19 +127,14 @@
     "nome": "Departamento Pessoal",
     "total": 65,
     "concluidas": 29,
-    "andamento": 23,
-    "atrasadas": 0,
-    "diasAtraso": 55,
+    "andamento": 21,
+    "atrasadas": 2,
+    "diasAtraso": 65,
     "noPrazo": 11,
-    "avaliadas": 17,
-    "pctNoPrazo": 65,
+    "avaliadas": 19,
+    "pctNoPrazo": 58,
     "tempoMedio": -0.1,
     "semanas": [
-     {
-      "inicio": "02/11",
-      "pctNoPrazo": 0,
-      "concluidas": 0
-     },
      {
       "inicio": "09/11",
       "pctNoPrazo": 25,
@@ -172,15 +167,20 @@
      },
      {
       "inicio": "21/12",
-      "pctNoPrazo": 65,
+      "pctNoPrazo": 58,
       "concluidas": 10
+     },
+     {
+      "inicio": "28/12",
+      "pctNoPrazo": 58,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 43,
-     "pctRespondidos30d": 2,
+     "enviados30d": 42,
+     "pctRespondidos30d": 0,
      "semResposta30d": 42,
-     "tempoMedioMin": 4
+     "tempoMedioMin": null
     }
    },
    {
@@ -195,11 +195,6 @@
     "pctNoPrazo": 100,
     "tempoMedio": -2.5,
     "semanas": [
-     {
-      "inicio": "02/11",
-      "pctNoPrazo": null,
-      "concluidas": 1
-     },
      {
       "inicio": "09/11",
       "pctNoPrazo": 100,
@@ -234,12 +229,17 @@
       "inicio": "21/12",
       "pctNoPrazo": 100,
       "concluidas": 0
+     },
+     {
+      "inicio": "28/12",
+      "pctNoPrazo": 100,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 17,
+     "enviados30d": 15,
      "pctRespondidos30d": 0,
-     "semResposta30d": 17,
+     "semResposta30d": 15,
      "tempoMedioMin": null
     }
    },
@@ -255,11 +255,6 @@
     "pctNoPrazo": 45,
     "tempoMedio": 0.7,
     "semanas": [
-     {
-      "inicio": "02/11",
-      "pctNoPrazo": 45,
-      "concluidas": 14
-     },
      {
       "inicio": "09/11",
       "pctNoPrazo": 45,
@@ -294,6 +289,11 @@
       "inicio": "21/12",
       "pctNoPrazo": 45,
       "concluidas": 0
+     },
+     {
+      "inicio": "28/12",
+      "pctNoPrazo": 45,
+      "concluidas": 0
      }
     ],
     "alertas": {
@@ -309,17 +309,12 @@
     "concluidas": 29,
     "andamento": 2,
     "atrasadas": 2,
-    "diasAtraso": 42,
+    "diasAtraso": 46,
     "noPrazo": 22,
     "avaliadas": 26,
     "pctNoPrazo": 85,
     "tempoMedio": -5,
     "semanas": [
-     {
-      "inicio": "02/11",
-      "pctNoPrazo": 100,
-      "concluidas": 2
-     },
      {
       "inicio": "09/11",
       "pctNoPrazo": 100,
@@ -354,12 +349,17 @@
       "inicio": "21/12",
       "pctNoPrazo": 85,
       "concluidas": 0
+     },
+     {
+      "inicio": "28/12",
+      "pctNoPrazo": 85,
+      "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 58,
+     "enviados30d": 60,
      "pctRespondidos30d": 0,
-     "semResposta30d": 58,
+     "semResposta30d": 60,
      "tempoMedioMin": null
     }
    }
