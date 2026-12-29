@@ -1,18 +1,18 @@
 {
- "geradoEm": "2026-12-29T03:07:44.582Z",
+ "geradoEm": "2026-12-29T17:38:05.931Z",
  "versao": 2,
  "dados": {
   "empresa": {
    "nome": "Visão geral da ElevaLife",
    "total": 369,
-   "concluidas": 163,
-   "andamento": 45,
+   "concluidas": 183,
+   "andamento": 54,
    "atrasadas": 10,
    "diasAtraso": 406,
-   "noPrazo": 76,
-   "avaliadas": 135,
-   "pctNoPrazo": 56,
-   "tempoMedio": -0.1,
+   "noPrazo": 77,
+   "avaliadas": 136,
+   "pctNoPrazo": 57,
+   "tempoMedio": -0.2,
    "semanas": [
     {
      "inicio": "09/11",
@@ -51,14 +51,14 @@
     },
     {
      "inicio": "28/12",
-     "pctNoPrazo": 56,
-     "concluidas": 0
+     "pctNoPrazo": 57,
+     "concluidas": 20
     }
    ],
    "alertas": {
-    "enviados30d": 218,
+    "enviados30d": 221,
     "pctRespondidos30d": 4,
-    "semResposta30d": 209,
+    "semResposta30d": 212,
     "tempoMedioMin": 39
    }
   },
@@ -117,9 +117,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 98,
+     "enviados30d": 99,
      "pctRespondidos30d": 7,
-     "semResposta30d": 91,
+     "semResposta30d": 92,
      "tempoMedioMin": 50
     }
    },
@@ -306,14 +306,14 @@
    {
     "nome": "Recursos Humanos",
     "total": 71,
-    "concluidas": 29,
-    "andamento": 2,
+    "concluidas": 49,
+    "andamento": 11,
     "atrasadas": 2,
     "diasAtraso": 48,
-    "noPrazo": 22,
-    "avaliadas": 26,
+    "noPrazo": 23,
+    "avaliadas": 27,
     "pctNoPrazo": 85,
-    "tempoMedio": -5,
+    "tempoMedio": -5.7,
     "semanas": [
      {
       "inicio": "09/11",
@@ -353,13 +353,13 @@
      {
       "inicio": "28/12",
       "pctNoPrazo": 85,
-      "concluidas": 0
+      "concluidas": 20
      }
     ],
     "alertas": {
-     "enviados30d": 60,
+     "enviados30d": 62,
      "pctRespondidos30d": 0,
-     "semResposta30d": 60,
+     "semResposta30d": 62,
      "tempoMedioMin": null
     }
    }
