@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-28T20:28:10.870Z",
+ "geradoEm": "2026-12-29T03:07:44.582Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -8,7 +8,7 @@
    "concluidas": 163,
    "andamento": 45,
    "atrasadas": 10,
-   "diasAtraso": 396,
+   "diasAtraso": 406,
    "noPrazo": 76,
    "avaliadas": 135,
    "pctNoPrazo": 56,
@@ -69,7 +69,7 @@
     "concluidas": 52,
     "andamento": 22,
     "atrasadas": 6,
-    "diasAtraso": 257,
+    "diasAtraso": 263,
     "noPrazo": 22,
     "avaliadas": 48,
     "pctNoPrazo": 46,
@@ -129,7 +129,7 @@
     "concluidas": 29,
     "andamento": 21,
     "atrasadas": 2,
-    "diasAtraso": 65,
+    "diasAtraso": 67,
     "noPrazo": 11,
     "avaliadas": 19,
     "pctNoPrazo": 58,
@@ -309,7 +309,7 @@
     "concluidas": 29,
     "andamento": 2,
     "atrasadas": 2,
-    "diasAtraso": 46,
+    "diasAtraso": 48,
     "noPrazo": 22,
     "avaliadas": 26,
     "pctNoPrazo": 85,
