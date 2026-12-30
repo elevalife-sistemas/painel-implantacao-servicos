@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-30T03:10:16.371Z",
+ "geradoEm": "2026-12-30T17:23:49.854Z",
  "versao": 2,
  "dados": {
   "empresa": {
@@ -7,11 +7,11 @@
    "total": 369,
    "concluidas": 183,
    "andamento": 54,
-   "atrasadas": 10,
-   "diasAtraso": 416,
+   "atrasadas": 12,
+   "diasAtraso": 418,
    "noPrazo": 77,
-   "avaliadas": 136,
-   "pctNoPrazo": 57,
+   "avaliadas": 138,
+   "pctNoPrazo": 56,
    "tempoMedio": -0.2,
    "semanas": [
     {
@@ -51,14 +51,14 @@
     },
     {
      "inicio": "28/12",
-     "pctNoPrazo": 57,
+     "pctNoPrazo": 56,
      "concluidas": 20
     }
    ],
    "alertas": {
-    "enviados30d": 221,
+    "enviados30d": 224,
     "pctRespondidos30d": 4,
-    "semResposta30d": 212,
+    "semResposta30d": 215,
     "tempoMedioMin": 39
    }
   },
@@ -68,11 +68,11 @@
     "total": 180,
     "concluidas": 52,
     "andamento": 22,
-    "atrasadas": 6,
-    "diasAtraso": 269,
+    "atrasadas": 8,
+    "diasAtraso": 271,
     "noPrazo": 22,
-    "avaliadas": 48,
-    "pctNoPrazo": 46,
+    "avaliadas": 50,
+    "pctNoPrazo": 44,
     "tempoMedio": 2.3,
     "semanas": [
      {
@@ -112,14 +112,14 @@
      },
      {
       "inicio": "28/12",
-      "pctNoPrazo": 46,
+      "pctNoPrazo": 44,
       "concluidas": 0
      }
     ],
     "alertas": {
-     "enviados30d": 99,
+     "enviados30d": 100,
      "pctRespondidos30d": 7,
-     "semResposta30d": 92,
+     "semResposta30d": 93,
      "tempoMedioMin": 50
     }
    },
@@ -177,9 +177,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 42,
+     "enviados30d": 43,
      "pctRespondidos30d": 0,
-     "semResposta30d": 42,
+     "semResposta30d": 43,
      "tempoMedioMin": null
     }
    },
@@ -237,9 +237,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 15,
+     "enviados30d": 14,
      "pctRespondidos30d": 0,
-     "semResposta30d": 15,
+     "semResposta30d": 14,
      "tempoMedioMin": null
     }
    },
@@ -357,9 +357,9 @@
      }
     ],
     "alertas": {
-     "enviados30d": 62,
+     "enviados30d": 64,
      "pctRespondidos30d": 0,
-     "semResposta30d": 62,
+     "semResposta30d": 64,
      "tempoMedioMin": null
     }
    }
